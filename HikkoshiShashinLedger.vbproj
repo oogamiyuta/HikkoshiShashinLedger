@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>HikkoshiShashinLedger</RootNamespace>
+    <AssemblyName>HikkoshiShashinLedger</AssemblyName>
+    <StartupObject>HikkoshiShashinLedger.Program</StartupObject>
+    <MyType>Empty</MyType>
+    <OptionStrict>On</OptionStrict>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionInfer>On</OptionInfer>
+    <Nullable>disable</Nullable>
+    <DebugType Condition="'$(Configuration)'=='Release'">none</DebugType>
+    <Version>1.0.0</Version>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Product>引っ越し写真台帳 (無料版)</Product>
+    <Description>箱・家具の状態を写真とQRラベル、証拠PDFで記録する引っ越し台帳ツール 無料版</Description>
+  </PropertyGroup>
+
+</Project>

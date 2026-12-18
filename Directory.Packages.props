@@ -1,0 +1,6 @@
+<Project>
+  <!-- 外部NuGetパッケージは未使用(.NET 10標準ライブラリのみ)。判断はTHIRD-PARTY-NOTICES.md参照。 -->
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+</Project>
